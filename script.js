@@ -31,7 +31,7 @@
     help: `Available commands:\n  about      — who I am\n  skills     — tech stack\n  projects   — list projects\n  contact    — how to reach me\n  sudo hire-me\n  clear      — clear the screen`,
     about: `Nouaamane Ait Sfia — Full-Stack Developer based in Agadir, Morocco.\nReact / Node.js / Laravel / Python, with a growing interest in how LLMs work under the hood.`,
     skills: `Frontend: React, Next.js, Vue, Angular, TypeScript\nBackend: Node.js, Python, Express, NestJS, Java/Spring, Laravel\nDB: MongoDB, PostgreSQL, MySQL\nAI: Constrained decoding, function calling`,
-    projects: `Rento          — roommate-matching platform\nRedLine        — Laravel freelance marketplace\nBook_express   — REST API for books\neventoV2       — event management app\n→ github.com/nait-sfi`,
+    projects: `Rento              — roommate-matching platform\nRedLine            — Laravel freelance marketplace\nBook_express       — REST API for books\neventoV2           — event management app\ncall-me-baby       — constrained-decoding LLM prototype\nFly-in the Sky     — multi-drone routing simulator\ncodexion           — POSIX threads concurrency simulation\nNutri-App           — personalized nutrition planner\nReWaste            — skip selector with live API data\nCinema             — cinema reservations front end\nStock Management   — mobile inventory tracker\n→ github.com/nait-sfi`,
     contact: `Email:    nouamaneaitsfia@gmail.com\nPhone:    +212 666-932-934\nGitHub:   github.com/nait-sfi\nLinkedIn: linkedin.com/in/aitsfia-nouaamane`,
     whoami: `nait-sfi`,
   };
